@@ -1,0 +1,3 @@
+# Netlify: hand every path to the single-page app so deep links like
+# /orders/<id> still work on a hard refresh.
+/*  /index.html  200

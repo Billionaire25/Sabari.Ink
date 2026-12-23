@@ -1,4 +1,3 @@
-# Sabari.Ink
 # Sabari.Ink — Merchant Management System
 
 Merchants, products, orders, payments and merchant emails in one hosted web app.
